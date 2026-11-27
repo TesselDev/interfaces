@@ -1,0 +1,25 @@
+{
+  "name": "tessel-interfaces",
+  "version": "1.0.0",
+  "description": "ABIs and addresses of the Tessel contracts on chain 4663",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "abi",
+    "deployments",
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
