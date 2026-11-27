@@ -29,7 +29,7 @@ const count = await client.readContract({
 
 | Path | What it holds |
 | --- | --- |
-| `abi/<Contract>.json` | Plain JSON ABI for each contract |
+| `abi/<Contract>.json` | Plain JSON ABI for each contract (`TesselBuyback` is on the test network only until the TESSEL token launches) |
 | `deployments/4663.json` | Addresses, tokens and the first block |
 | `src/` | TypeScript sources |
 | `dist/` | Compiled ES modules and type declarations |

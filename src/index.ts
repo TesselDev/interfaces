@@ -5,4 +5,6 @@ export { tesselRangePoolAbi } from "./tesselRangePoolAbi.js";
 export { tesselPositionsAbi } from "./tesselPositionsAbi.js";
 export { tesselChartersAbi } from "./tesselChartersAbi.js";
 export { tesselCreditAbi } from "./tesselCreditAbi.js";
+export { tesselEthRouterAbi } from "./tesselEthRouterAbi.js";
+export { tesselBuybackAbi } from "./tesselBuybackAbi.js";
 export { tesselDeployment } from "./robinhoodChain.js";

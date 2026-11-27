@@ -4,6 +4,7 @@ export declare const tesselDeployment: {
     readonly contracts: {
         readonly hub: "0x75F5CcF1891167a96f338A850E3D92DeB766f38c";
         readonly router: "0x546848869D85b6da9F2a062303d98552cd41b58a";
+        readonly ethRouter: "0x07E606d0135D458a97fe5b16C9295c790de495f9";
         readonly positions: "0xde4C15E7513bb06e50c508e1DcFa111590893ECe";
         readonly charters: "0x80b023da132cefB5C035674C6AF478F7c841200D";
         readonly credit: "0x62Eb12a0cA2a8fdF9A4d07EEB292e591468df60e";
