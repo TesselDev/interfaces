@@ -1,7 +1,7 @@
 {
   "name": "tessel-interfaces",
-  "version": "1.0.0",
-  "description": "ABIs and addresses of the Tessel contracts on chain 4663",
+  "version": "1.1.0",
+  "description": "ABIs and addresses of the Tessel contracts on Robinhood Chain, Arbitrum One, Base, Ethereum and BNB Chain",
   "license": "MIT",
   "type": "module",
   "exports": {
