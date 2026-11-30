@@ -5,6 +5,8 @@ Base (8453), Ethereum (1) and BNB Chain (56).
 
 The ABIs are exported `as const`, so viem and wagmi infer argument and return types.
 
+The Tessel token is TESSEL on Robinhood Chain: [`0x9eE0ccb81756fa7EF4719a14B450A65b88e3Bb3E`](https://robinhoodchain.blockscout.com/address/0x9eE0ccb81756fa7EF4719a14B450A65b88e3Bb3E). App: [tessel.family](https://tessel.family).
+
 ## Install
 
 ```bash
